@@ -1,0 +1,35 @@
+/* css global */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  user-select: none;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: rgb(255, 230, 201);
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #ffd16f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ffae00;
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ffb765;
+}
+
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #ffae00 #ffb83560;
+}
